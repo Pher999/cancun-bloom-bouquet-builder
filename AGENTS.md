@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project architecture
+- Keep flower prices, mode constraints, calculation and WhatsApp message formatting in `src/lib/order.ts` with unit tests; a shared source keeps every order entry point consistent.
+- Meta hooks remain inactive until a real authorized Pixel and advertising consent are configured; never invent an identifier or transmit without permission.
